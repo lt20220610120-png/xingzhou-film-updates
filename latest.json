@@ -1,12 +1,12 @@
 {
-  "version": "2.8.215",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.215/Xingzhou-Film-Tencent-Setup-2.8.215.exe",
-  "notes": "## 行舟影视 2.8.215\n\n- 清单核实、分镜和视频池现在共用项目内的提示词版本选择。各版本分别保存分镜、正文、生成参数和视频，剧本、美术资产和人物音色仍可跨版本复用。\n- 视频池下载和剪映草稿导出使用当前版本。已有单版本项目继续沿用原分镜和视频。\n- 管理后台保留软件授权卡密、用户与邀请、WorkBuddy 号池和运行故障看板。旧总控页签的本机记忆会自动转到用户与邀请。",
-  "sha256": "db67dc866c9bf5df36e563f6af1963fcbada43d234a845c97a2787cee06291e4",
-  "size": 95218240,
-  "publishedAt": "2026-11-30T14:27:20.665617+00:00",
+  "version": "2.8.216",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.216/Xingzhou-Film-Tencent-Setup-2.8.216.exe",
+  "notes": "## 行舟影视 2.8.216\n\n- 分镜常驻紧凑的生成结果栏，可用「+」导入电脑上的 MP4、MOV 或 WebM 视频。视频池镜头详情也支持补传，包括尚未生成的镜头。\n- 导入视频保存本机托管副本，归当前项目和提示词版本，可预览、下载、手动共享及导出剪映草稿。\n- 视频池可按集分文件夹或平铺到同一项目文件夹，并记住下载方式。\n- 图视生成与协作分镜结果独立。图视生成、分镜与视频池详情支持勾选删除，删除前显示具体数量与范围。",
+  "sha256": "f0f9bc96e101637bf23acd511176f768002dab28d16fc0dfa1c287cf95480b0a",
+  "size": 95222463,
+  "publishedAt": "2026-11-30T14:54:31.997047+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "AMA+pDqwjf8wyx1Be7Wl4jtRZ73yid5nkA68hcuQduWIkyCGYEUM2QckKxm+iTP2vJXGINmNIhX7Ny7B9FI3AA=="
+    "value": "fojTN0fN8BGF5DqLKJl3smrCB88s1e87nluP2hrDqRizXBWcbywwwY8dHrbDl+H9SF/W6m1NE8KZuGoLj/2sBA=="
   }
 }
