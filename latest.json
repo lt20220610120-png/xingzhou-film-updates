@@ -1,12 +1,12 @@
 {
-  "version": "2.8.214",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.214/Xingzhou-Film-Tencent-Setup-2.8.214.exe",
-  "notes": "# 行舟影视 2.8.214\n\n- 资产与美术页收紧顶部工具区。批次可并排查看，已结束记录可关闭或一键清理。\n- 同类运行故障在滚动 10 分钟内累计达到 5 次发送一封纯文本邮件，同类邮件间隔至少 30 分钟。\n- 管理后台新增「运行故障看板」，支持按时间和类型筛选、刷新及复制本页脱敏摘要。",
-  "sha256": "5eb4127d7582484c3891446be970d06105b7a453edab04829361c527a7a4568d",
-  "size": 95325781,
-  "publishedAt": "2026-11-30T09:54:06.237867+00:00",
+  "version": "2.8.215",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.215/Xingzhou-Film-Tencent-Setup-2.8.215.exe",
+  "notes": "## 行舟影视 2.8.215\n\n- 清单核实、分镜和视频池现在共用项目内的提示词版本选择。各版本分别保存分镜、正文、生成参数和视频，剧本、美术资产和人物音色仍可跨版本复用。\n- 视频池下载和剪映草稿导出使用当前版本。已有单版本项目继续沿用原分镜和视频。\n- 管理后台保留软件授权卡密、用户与邀请、WorkBuddy 号池和运行故障看板。旧总控页签的本机记忆会自动转到用户与邀请。",
+  "sha256": "db67dc866c9bf5df36e563f6af1963fcbada43d234a845c97a2787cee06291e4",
+  "size": 95218240,
+  "publishedAt": "2026-11-30T14:27:20.665617+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "K4xf2utlX12IPaIukdGBL5SJRD4kLAirDbVkhXWDCE60Vjb2eOfr5Djg80XDd2kb2Hy7sZlvO25Qs89ITRq6AQ=="
+    "value": "AMA+pDqwjf8wyx1Be7Wl4jtRZ73yid5nkA68hcuQduWIkyCGYEUM2QckKxm+iTP2vJXGINmNIhX7Ny7B9FI3AA=="
   }
 }
