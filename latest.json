@@ -1,12 +1,12 @@
 {
-  "version": "2.8.220",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.220/Xingzhou-Film-Tencent-Setup-2.8.220.exe",
-  "notes": "# 行舟影视 2.8.220\n\n- WorkBuddy 美术分析恢复流式接收、输出长度设置与限流冷却。\n- 信息读取按集顺序承接账本。临时故障在当集自动重试，持续失败停在当集，恢复后可继续。点击停止可立即取消等待。\n- 分镜生成结果顶栏常驻「刷新结果」「上传视频」与删除操作，给视频卡片留出完整空间。",
-  "sha256": "06f1293cf8c7c939fa00db59e5ff39702d64bcd925a4ddfa8df590270cfca6bd",
-  "size": 95263501,
-  "publishedAt": "2026-12-01T03:23:19.581051+00:00",
+  "version": "2.8.221",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.221/Xingzhou-Film-Tencent-Setup-2.8.221.exe",
+  "notes": "# 行舟影视 2.8.221\n\n- WorkBuddy 的 DeepSeek 美术分析明确关闭深度思考，继续使用流式接收。提示词关联从 4096 输出 Token 起步。\n- 本集候选清单完整保存后，后台补齐细节与下一集清单并行推进。失败时保留检查点，修复后可继续。",
+  "sha256": "105e89f39f33bc5bfa16c526f71f92db7f21bc94c4f6433665b243ee6bc06da2",
+  "size": 95262890,
+  "publishedAt": "2026-12-01T05:31:54.688687+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "IdmeZZk4HIdVFjjkUGZThIvp07CEYH+KWD4ox9CdfGJtu2Xir8CfSur1uyZvbhd2nLOF8rQwytLE1o1ZYr4DCw=="
+    "value": "7La3k+NwzhR7VHU0XEgxolP9K4OLMYBfuicoNPJr39yj2mHYTU0rfjfC7eDA+A3FTU+ejiTqgIm3hARUKRq/AA=="
   }
 }
