@@ -1,12 +1,12 @@
 {
-  "version": "2.8.223",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.223/Xingzhou-Film-Tencent-Setup-2.8.223.exe",
-  "notes": "# 行舟影视 2.8.223\n\n- 对白、场景、信息卡或单条提示词的内容问题会保留在待核对列表，其余分集继续分析。\n- 继续分析时复用已保存的清单和画面关联，只补齐失败步骤及受影响的讲话人。局部待补完成后才自动发布全剧。\n- 停止、等待人工核实、局部待补和真实暂停状态在重开项目后按原状态恢复。",
-  "sha256": "aaa22074b0f3caf0e4bae8b5c7d6a5d487a84807501ab71454896b1ed50da03c",
-  "size": 95268363,
-  "publishedAt": "2026-12-01T07:30:31.212261+00:00",
+  "version": "2.8.224",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.224/Xingzhou-Film-Tencent-Setup-2.8.224.exe",
+  "notes": "# 2.8.224\n\n- 云端暂时无法核验登录状态时，只暂停当前需要在线复核的操作。本机登录凭据和正在运行的美术分析继续保留。\n- 明确吊销会话或停用账号时，清理旧会话并停止旧账号任务。切换账号后，迟到的复核回包自动丢弃。",
+  "sha256": "5779a10701430b72021441bc1944a3925dc6a37d7a85b6549c7a3bbd515a41c7",
+  "size": 95270462,
+  "publishedAt": "2026-12-01T09:30:04.557167+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "ZKBiALfWL2dzsMUdlpV9LqvhUMpnbtSuRydEQXqdBhkkL+FSsuS5LyKPBIxX86XfPv3BrJdOuTKeohy0Ogw0Dg=="
+    "value": "DBPdQG/zez/9dG5wD8NNnRpoXEwJsh0KV8MVJnEN+20cJ+yDwl8SkO7VUhFjE5NiRtJnzRXsHeDKzxI9zu20Cg=="
   }
 }
