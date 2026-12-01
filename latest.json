@@ -1,12 +1,12 @@
 {
-  "version": "2.8.224",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.224/Xingzhou-Film-Tencent-Setup-2.8.224.exe",
-  "notes": "# 2.8.224\n\n- 云端暂时无法核验登录状态时，只暂停当前需要在线复核的操作。本机登录凭据和正在运行的美术分析继续保留。\n- 明确吊销会话或停用账号时，清理旧会话并停止旧账号任务。切换账号后，迟到的复核回包自动丢弃。",
-  "sha256": "5779a10701430b72021441bc1944a3925dc6a37d7a85b6549c7a3bbd515a41c7",
-  "size": 95270462,
-  "publishedAt": "2026-12-01T09:30:04.557167+00:00",
+  "version": "2.8.225",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.225/Xingzhou-Film-Tencent-Setup-2.8.225.exe",
+  "notes": "# 2.8.225\n\n- 无需核实发布按条目处理。画面清单和关联就绪的提示词直接进分镜，失败项可续跑补发。\n- 对白支持剧本中的简称、括号神态和同一行摘录，异常引句只影响本条。续跑显示关联与发布进度。\n- 回收站统一管理导演项目与本机、云端协作项目，默认保留三天，支持恢复和永久删除。",
+  "sha256": "06b06d0b41fb2b1661b64ed36c692a9f4788c98a8eb1bb125ee7a3b47cd4c848",
+  "size": 95272498,
+  "publishedAt": "2026-12-01T10:37:12.498836+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "DBPdQG/zez/9dG5wD8NNnRpoXEwJsh0KV8MVJnEN+20cJ+yDwl8SkO7VUhFjE5NiRtJnzRXsHeDKzxI9zu20Cg=="
+    "value": "bKk6Ovf7HSGoM1Rpra9UC9ecDbKGk5kWsyaAVTFyTfqKTN17G0Anxg6jiicuFnO7jd8yzUp41MU/JaN3pPspBw=="
   }
 }
