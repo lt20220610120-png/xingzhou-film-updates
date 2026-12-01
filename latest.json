@@ -1,12 +1,12 @@
 {
-  "version": "2.8.221",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.221/Xingzhou-Film-Tencent-Setup-2.8.221.exe",
-  "notes": "# 行舟影视 2.8.221\n\n- WorkBuddy 的 DeepSeek 美术分析明确关闭深度思考，继续使用流式接收。提示词关联从 4096 输出 Token 起步。\n- 本集候选清单完整保存后，后台补齐细节与下一集清单并行推进。失败时保留检查点，修复后可继续。",
-  "sha256": "105e89f39f33bc5bfa16c526f71f92db7f21bc94c4f6433665b243ee6bc06da2",
-  "size": 95262890,
-  "publishedAt": "2026-12-01T05:31:54.688687+00:00",
+  "version": "2.8.222",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.222/Xingzhou-Film-Tencent-Setup-2.8.222.exe",
+  "notes": "# 行舟影视 2.8.222\n\n- 提示词关联从登记到保存使用同一份原文和场景输入，保护人工锁定、版本切换及其他窗口接手。\n- 本轮后台详情更新时自动用最新清单补跑关联。未完成条目会留待处理，其余分集继续分析，全部就绪后才自动发布。",
+  "sha256": "6660332abb48affc805136c57e01ab12abaebea4a2efaee3694c80e97e92c792",
+  "size": 95265300,
+  "publishedAt": "2026-12-01T06:07:37.181678+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "7La3k+NwzhR7VHU0XEgxolP9K4OLMYBfuicoNPJr39yj2mHYTU0rfjfC7eDA+A3FTU+ejiTqgIm3hARUKRq/AA=="
+    "value": "d7BoTcCC2zU67M3Vknr4+nnousAjhoUVlkBLfzV+3wdhYZJGBFYTlLkffl7wUP66ZQL0WV5lO7TchA3u3HtJBw=="
   }
 }
