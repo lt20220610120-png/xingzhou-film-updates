@@ -1,12 +1,12 @@
 {
-  "version": "2.8.222",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.222/Xingzhou-Film-Tencent-Setup-2.8.222.exe",
-  "notes": "# 行舟影视 2.8.222\n\n- 提示词关联从登记到保存使用同一份原文和场景输入，保护人工锁定、版本切换及其他窗口接手。\n- 本轮后台详情更新时自动用最新清单补跑关联。未完成条目会留待处理，其余分集继续分析，全部就绪后才自动发布。",
-  "sha256": "6660332abb48affc805136c57e01ab12abaebea4a2efaee3694c80e97e92c792",
-  "size": 95265300,
-  "publishedAt": "2026-12-01T06:07:37.181678+00:00",
+  "version": "2.8.223",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.223/Xingzhou-Film-Tencent-Setup-2.8.223.exe",
+  "notes": "# 行舟影视 2.8.223\n\n- 对白、场景、信息卡或单条提示词的内容问题会保留在待核对列表，其余分集继续分析。\n- 继续分析时复用已保存的清单和画面关联，只补齐失败步骤及受影响的讲话人。局部待补完成后才自动发布全剧。\n- 停止、等待人工核实、局部待补和真实暂停状态在重开项目后按原状态恢复。",
+  "sha256": "aaa22074b0f3caf0e4bae8b5c7d6a5d487a84807501ab71454896b1ed50da03c",
+  "size": 95268363,
+  "publishedAt": "2026-12-01T07:30:31.212261+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "d7BoTcCC2zU67M3Vknr4+nnousAjhoUVlkBLfzV+3wdhYZJGBFYTlLkffl7wUP66ZQL0WV5lO7TchA3u3HtJBw=="
+    "value": "ZKBiALfWL2dzsMUdlpV9LqvhUMpnbtSuRydEQXqdBhkkL+FSsuS5LyKPBIxX86XfPv3BrJdOuTKeohy0Ogw0Dg=="
   }
 }
