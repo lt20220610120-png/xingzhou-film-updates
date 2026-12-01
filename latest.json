@@ -1,12 +1,12 @@
 {
-  "version": "2.8.219",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.219/Xingzhou-Film-Tencent-Setup-2.8.219.exe",
-  "notes": "# 行舟影视 2.8.219\n\n- 修复管理员打开管理后台时普通用户行缺少图标引用导致的崩溃，恢复制片身份切换。\n- 美术分析直接报告模型与 API 错误，在异常分集暂停，保留可用清单与原始回包。空白失败记录退出候选清单统计。\n- 信息读取可随时查看、补充和保存全剧背景，移除分析方式下方的重复说明。\n- WorkBuddy 回环网关的美术分析沿用连接测试兼容请求格式。\n- 还原分镜视频结果卡的完整预览和操作区，保留常驻导入卡。图视生成、分镜和视频池共用单行结果工具栏。",
-  "sha256": "627757a8d8bc406e4ccaac1fe63a1884312efeb0b5530c02ba5d009effbdaa1d",
-  "size": 95203385,
-  "publishedAt": "2026-12-01T02:26:54.783990+00:00",
+  "version": "2.8.220",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.220/Xingzhou-Film-Tencent-Setup-2.8.220.exe",
+  "notes": "# 行舟影视 2.8.220\n\n- WorkBuddy 美术分析恢复流式接收、输出长度设置与限流冷却。\n- 信息读取按集顺序承接账本。临时故障在当集自动重试，持续失败停在当集，恢复后可继续。点击停止可立即取消等待。\n- 分镜生成结果顶栏常驻「刷新结果」「上传视频」与删除操作，给视频卡片留出完整空间。",
+  "sha256": "06f1293cf8c7c939fa00db59e5ff39702d64bcd925a4ddfa8df590270cfca6bd",
+  "size": 95263501,
+  "publishedAt": "2026-12-01T03:23:19.581051+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "eCIjhV5aMsHJERL+RZy2iERGg2n4Ou4MYBEk44uBnePJn5HCtfcg8UuDrFmTOlbUvMFxIFxnJkFm/zP6hjjIAA=="
+    "value": "IdmeZZk4HIdVFjjkUGZThIvp07CEYH+KWD4ox9CdfGJtu2Xir8CfSur1uyZvbhd2nLOF8rQwytLE1o1ZYr4DCw=="
   }
 }
