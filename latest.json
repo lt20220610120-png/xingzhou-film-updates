@@ -1,12 +1,12 @@
 {
-  "version": "2.8.225",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.225/Xingzhou-Film-Tencent-Setup-2.8.225.exe",
-  "notes": "# 2.8.225\n\n- 无需核实发布按条目处理。画面清单和关联就绪的提示词直接进分镜，失败项可续跑补发。\n- 对白支持剧本中的简称、括号神态和同一行摘录，异常引句只影响本条。续跑显示关联与发布进度。\n- 回收站统一管理导演项目与本机、云端协作项目，默认保留三天，支持恢复和永久删除。",
-  "sha256": "06b06d0b41fb2b1661b64ed36c692a9f4788c98a8eb1bb125ee7a3b47cd4c848",
-  "size": 95272498,
-  "publishedAt": "2026-12-01T10:37:12.498836+00:00",
+  "version": "2.8.226",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.226/Xingzhou-Film-Tencent-Setup-2.8.226.exe",
+  "notes": "# 2.8.226\n\n- LibTV 图片和需要存到本机的视频按官方会员规则下载。资产卡可查询原节点、打开原画布，原图已下载时可单独重试保存。\n- 同一行舟账号可以连接多个 LibTV 账号。复制一次性授权链接到目标账号所在的浏览器即可连接。各账号分别管理空间、画布、模型和额度状态。\n- 批量生成按入队时选择的账号与空间提交。已确认归属的旧任务可以恢复，查询和继续保存均使用原任务。",
+  "sha256": "555d6a57c1905bf179fd31eeccbbe1500e54087d6b1e1bdbab2f2d8e74baf942",
+  "size": 95290812,
+  "publishedAt": "2026-12-02T11:19:36.550217+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "bKk6Ovf7HSGoM1Rpra9UC9ecDbKGk5kWsyaAVTFyTfqKTN17G0Anxg6jiicuFnO7jd8yzUp41MU/JaN3pPspBw=="
+    "value": "G0y7XFNjHEEsrOaob3MIjKT/Y7oFnvhUthleEhDO9a+fruVZIqJUGsL7nwP0UeYyb8qes8S+OqbbOaEU2MDkBA=="
   }
 }
