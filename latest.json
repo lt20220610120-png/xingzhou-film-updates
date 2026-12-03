@@ -1,12 +1,12 @@
 {
-  "version": "2.8.227",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.227/Xingzhou-Film-Tencent-Setup-2.8.227.exe",
-  "notes": "# 2.8.227\n\n- 视频池支持多选集数和分镜。默认下载所选分镜的全部成功视频，镜头详情可单选视频或恢复全选。\n- 下载全剧时保留外层剧名目录。部分下载直接写入所选目录，同镜头多条视频分别命名。\n- LibTV 自动匹配原账号和空间，复用有效本机视频，遇临时网络故障自动重试。下载显示实时进度，可查看未完成镜头并单独补下。",
-  "sha256": "7a03130dd106c3906e1fef6452c26b2a58bfa36f35e7b69ae29423439d7f3c7a",
-  "size": 95293597,
-  "publishedAt": "2026-12-03T03:47:48.671529+00:00",
+  "version": "2.8.228",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.228/Xingzhou-Film-Tencent-Setup-2.8.228.exe",
+  "notes": "# 2.8.228\n\n- 视频池保留未完成下载记录。切页、切换账号或重启后，回到原账号和项目即可在原目录补下剩余视频。\n- 重选同一保存目录会先验证已有视频，跳过完整文件，补下缺失或可安全修复的残留。检测到同名异内容时保留原文件并提示。\n- 下载汇总分别显示已下载、已存在跳过和未完成条数，可主动忽略未完成记录。",
+  "sha256": "d9181b145ed3cca95fe923c44d02287d1113949279fb4250132d17fb10215836",
+  "size": 95295708,
+  "publishedAt": "2026-12-03T07:18:54.242980+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "NILkLHREKWYrU5qT2iw/qDw1934MKKhnX46qnG3ZfysV2tWSWqIRuU6f4YUtgJSxdiRfCYRUSQdgCA16XN4wBg=="
+    "value": "Gj2Er0Ut2IllBdPqiuHUwHVI7XQsR7M5k++TgSM9LD/3mMOsBv8Qf/7/Kr9Hh6EdLn0lD8yt5q3GBtu5nvqfCg=="
   }
 }
