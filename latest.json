@@ -1,12 +1,12 @@
 {
-  "version": "2.8.226",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.226/Xingzhou-Film-Tencent-Setup-2.8.226.exe",
-  "notes": "# 2.8.226\n\n- LibTV 图片和需要存到本机的视频按官方会员规则下载。资产卡可查询原节点、打开原画布，原图已下载时可单独重试保存。\n- 同一行舟账号可以连接多个 LibTV 账号。复制一次性授权链接到目标账号所在的浏览器即可连接。各账号分别管理空间、画布、模型和额度状态。\n- 批量生成按入队时选择的账号与空间提交。已确认归属的旧任务可以恢复，查询和继续保存均使用原任务。",
-  "sha256": "555d6a57c1905bf179fd31eeccbbe1500e54087d6b1e1bdbab2f2d8e74baf942",
-  "size": 95290812,
-  "publishedAt": "2026-12-02T11:19:36.550217+00:00",
+  "version": "2.8.227",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.227/Xingzhou-Film-Tencent-Setup-2.8.227.exe",
+  "notes": "# 2.8.227\n\n- 视频池支持多选集数和分镜。默认下载所选分镜的全部成功视频，镜头详情可单选视频或恢复全选。\n- 下载全剧时保留外层剧名目录。部分下载直接写入所选目录，同镜头多条视频分别命名。\n- LibTV 自动匹配原账号和空间，复用有效本机视频，遇临时网络故障自动重试。下载显示实时进度，可查看未完成镜头并单独补下。",
+  "sha256": "7a03130dd106c3906e1fef6452c26b2a58bfa36f35e7b69ae29423439d7f3c7a",
+  "size": 95293597,
+  "publishedAt": "2026-12-03T03:47:48.671529+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "G0y7XFNjHEEsrOaob3MIjKT/Y7oFnvhUthleEhDO9a+fruVZIqJUGsL7nwP0UeYyb8qes8S+OqbbOaEU2MDkBA=="
+    "value": "NILkLHREKWYrU5qT2iw/qDw1934MKKhnX46qnG3ZfysV2tWSWqIRuU6f4YUtgJSxdiRfCYRUSQdgCA16XN4wBg=="
   }
 }
