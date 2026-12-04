@@ -1,12 +1,12 @@
 {
-  "version": "2.8.229",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.229/Xingzhou-Film-Tencent-Setup-2.8.229.exe",
-  "notes": "# 行舟影视 2.8.229\n\n- 资产与美术批量生图使用顶部当前渠道。已核实归属不同的旧任务会解除待恢复关联，同渠道继续取回原图。批次显示渠道与型号，LibTV 断连时保留单卡已选型号。\n- LibTV 区分本机启动核对与官网排队。原节点确认为空闲且上次请求确认未发出时，最多自动补发一次启动。等待核对的任务可打开原画布，符合条件时也可从行舟启动原节点。\n- 官网返回排队状态时显示「官网排队中」。排队中的任务也可能标记为加载中，软件现在优先按官方状态判断。",
-  "sha256": "254b03668a98aa7e76569e55904098651ab4e0a93885ed5c004960c9e9fb6efc",
-  "size": 95299297,
-  "publishedAt": "2026-12-04T07:38:47.954212+00:00",
+  "version": "2.8.231",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.231/Xingzhou-Film-Tencent-Setup-2.8.231.exe",
+  "notes": "# 2.8.231\n\n- LibTV 刷新直接读取官网模型目录。官网暂时不可用时保留已成功获取的型号。\n- LibTV 保留已建节点及画布编号，后台只读追踪待确认、网页手动生成、运行和下载中的原任务。刷新结果、查询原任务和批量重查均只读。\n- 官网生成完成后，按官方会员与水印规则等待可下载文件并复查原节点。结果落盘后主动刷新分镜、视频池、图视生成，资产原图可自动保存到对应卡片。\n- LibTV 连接底层分开调度读取、上传下载与启动。仅对经确认没有发出的启动做有界恢复。\n\n- UStori 画布连接开放试用，支持查看模型与迁移旧 Like 绑定。视频提交仍关闭。",
+  "sha256": "17fdbc35e02e496173d96e67928d33868015cb573f314e342ff7e5276ece631b",
+  "size": 95307516,
+  "publishedAt": "2026-12-04T11:18:36.610534+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "ggUBbGmiqN6zd5PwbFuvC8xgCV7v4zjYQ0PYL5+0UMZL4gqFoR4pGezLnUVWYHizBmB4Ri06KCrtdWmny08fAA=="
+    "value": "pTbmlpy6FnbsnlIa6kt207mkTyqXgmJZCD7FYe3Wz87PdHXjFIv0AnpvbXPzItRed9i1rvxgtZn3jee/jP99DQ=="
   }
 }
