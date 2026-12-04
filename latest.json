@@ -1,12 +1,12 @@
 {
-  "version": "2.8.231",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.231/Xingzhou-Film-Tencent-Setup-2.8.231.exe",
-  "notes": "# 2.8.231\n\n- LibTV 刷新直接读取官网模型目录。官网暂时不可用时保留已成功获取的型号。\n- LibTV 保留已建节点及画布编号，后台只读追踪待确认、网页手动生成、运行和下载中的原任务。刷新结果、查询原任务和批量重查均只读。\n- 官网生成完成后，按官方会员与水印规则等待可下载文件并复查原节点。结果落盘后主动刷新分镜、视频池、图视生成，资产原图可自动保存到对应卡片。\n- LibTV 连接底层分开调度读取、上传下载与启动。仅对经确认没有发出的启动做有界恢复。\n\n- UStori 画布连接开放试用，支持查看模型与迁移旧 Like 绑定。视频提交仍关闭。",
-  "sha256": "17fdbc35e02e496173d96e67928d33868015cb573f314e342ff7e5276ece631b",
-  "size": 95307516,
-  "publishedAt": "2026-12-04T11:18:36.610534+00:00",
+  "version": "2.8.232",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.232/Xingzhou-Film-Tencent-Setup-2.8.232.exe",
+  "notes": "# 行舟影视 2.8.232\n\n- 已绑定的 UStori 画布支持在分镜里一键提交视频。保留当前模型、画幅、时长、分辨率和参考素材，生成完成后自动把视频取回原分镜。\n- 回执暂未返回时继续查询原任务，避免重复付费。浏览器已加载旧版连接扩展时，更新后在扩展管理页重新加载原扩展一次，保留现有配对和画布绑定。",
+  "sha256": "205c26f5487d877e438a5586ed7d897cd8b0a4692f2531608f9590e7ba934364",
+  "size": 95308276,
+  "publishedAt": "2026-12-04T18:23:42.589235+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "pTbmlpy6FnbsnlIa6kt207mkTyqXgmJZCD7FYe3Wz87PdHXjFIv0AnpvbXPzItRed9i1rvxgtZn3jee/jP99DQ=="
+    "value": "N2+D30FaWl0YXk6lCfT2yU+ppYWzyiDQGrUVsbfsOvvHQy4csec5bGy3DmHSpRU16aghgjjCCMG2CtHzBtdfCw=="
   }
 }
