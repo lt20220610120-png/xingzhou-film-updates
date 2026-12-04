@@ -1,12 +1,12 @@
 {
-  "version": "2.8.228",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.228/Xingzhou-Film-Tencent-Setup-2.8.228.exe",
-  "notes": "# 2.8.228\n\n- 视频池保留未完成下载记录。切页、切换账号或重启后，回到原账号和项目即可在原目录补下剩余视频。\n- 重选同一保存目录会先验证已有视频，跳过完整文件，补下缺失或可安全修复的残留。检测到同名异内容时保留原文件并提示。\n- 下载汇总分别显示已下载、已存在跳过和未完成条数，可主动忽略未完成记录。",
-  "sha256": "d9181b145ed3cca95fe923c44d02287d1113949279fb4250132d17fb10215836",
-  "size": 95295708,
-  "publishedAt": "2026-12-03T07:18:54.242980+00:00",
+  "version": "2.8.229",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.229/Xingzhou-Film-Tencent-Setup-2.8.229.exe",
+  "notes": "# 行舟影视 2.8.229\n\n- 资产与美术批量生图使用顶部当前渠道。已核实归属不同的旧任务会解除待恢复关联，同渠道继续取回原图。批次显示渠道与型号，LibTV 断连时保留单卡已选型号。\n- LibTV 区分本机启动核对与官网排队。原节点确认为空闲且上次请求确认未发出时，最多自动补发一次启动。等待核对的任务可打开原画布，符合条件时也可从行舟启动原节点。\n- 官网返回排队状态时显示「官网排队中」。排队中的任务也可能标记为加载中，软件现在优先按官方状态判断。",
+  "sha256": "254b03668a98aa7e76569e55904098651ab4e0a93885ed5c004960c9e9fb6efc",
+  "size": 95299297,
+  "publishedAt": "2026-12-04T07:38:47.954212+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "Gj2Er0Ut2IllBdPqiuHUwHVI7XQsR7M5k++TgSM9LD/3mMOsBv8Qf/7/Kr9Hh6EdLn0lD8yt5q3GBtu5nvqfCg=="
+    "value": "ggUBbGmiqN6zd5PwbFuvC8xgCV7v4zjYQ0PYL5+0UMZL4gqFoR4pGezLnUVWYHizBmB4Ri06KCrtdWmny08fAA=="
   }
 }
