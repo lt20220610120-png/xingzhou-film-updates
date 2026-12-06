@@ -1,12 +1,12 @@
 {
-  "version": "2.8.233",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.233/Xingzhou-Film-Tencent-Setup-2.8.233.exe",
-  "notes": "# 行舟影视 2.8.233\n\n- 角色卡采用的音色以「角色名音色」显示和上云。同源记录在分镜素材选择器合并为一行，支持旧云端引用和协作者试听。独立上传的音频保留原文件名。\n- 分镜的【基础设定】将人物、场景和道具参考标记放在名称后并去重。保留原文标点、素材顺序和旧音频编号。旧分镜随正常保存或生成写回。",
-  "sha256": "21fcba91d807ae134be06c05a1939276c25cad4fb04529440c98914f35bd0eeb",
-  "size": 95313569,
-  "publishedAt": "2026-12-06T04:27:38.109235+00:00",
+  "version": "2.8.234",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.234/Xingzhou-Film-Tencent-Setup-2.8.234.exe",
+  "notes": "# 行舟影视 2.8.234\n\n- 修复 2.8.233 正式安装包缺少画面引用模块，导致分镜单条及批量视频在提交前报错的问题。\n- 正式安装包增加模块依赖检查，并在包内运行分镜提交前校验，发布前再次核验待上传安装包。\n- 分镜场景引用跳过“白日”“室外”“夜内”等前缀，标在场景名后。打开旧分镜时按原有草稿规则纠正错位标签。",
+  "sha256": "dbbc781dcb3741fb403753fa7f02f20ec27fdb4df06f06af655e4600b49036ab",
+  "size": 95259191,
+  "publishedAt": "2026-12-06T05:18:48.402166+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "EUPcnXBneI7FxC7xuLP//uwKp/PRoFcSsL3S1nzlnX3XW+6y0SnigcXVb66S4qyu5tPXpeaDQ+JKdyGj8u3pAA=="
+    "value": "+2/ihFBk1CLT/7cgbszDoBYjS+5XAyA9+I9E6JNLZ+cppRClQy3gtCVeepC9xBHRQsPmF1j+5gZjdUz90Zi1CQ=="
   }
 }
