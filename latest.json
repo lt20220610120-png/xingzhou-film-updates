@@ -1,12 +1,12 @@
 {
-  "version": "2.8.235",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.235/Xingzhou-Film-Tencent-Setup-2.8.235.exe",
-  "notes": "# 行舟影视 2.8.235\n\n- 修复 LibTV 的启动名额在并发生成时未释放，导致后续分镜长时间等待的问题。官网确认受理后即可发送下一条，已排队和生成中的任务可继续并行。\n- 分镜单条、批量及资产图片区分“等待发送”和“正在核对启动”。发车后优先查询原节点，官网确认后实时更新状态。上传和下载继续错峰，查询不会重复启动。",
-  "sha256": "6d57257807302dd1034331783c1cccf33aa0e26036f41ec8740c9874ccac1ea1",
-  "size": 95260699,
-  "publishedAt": "2026-12-06T05:40:09.252691+00:00",
+  "version": "2.8.236",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.236/Xingzhou-Film-Tencent-Setup-2.8.236.exe",
+  "notes": "# 行舟影视 2.8.236\n\n- 人物、场景、道具与音色按基础设定中各区间的主体关联。保留原文标点，参考标签跟随主体，缺少单项时仍可查看已关联素材。\n- 分镜新增「按基础设定补齐关联」。主动导入场景素材也可给唯一匹配的主体补标，两项操作均保留手动移除记录。需要找回移除的素材时可使用「恢复素材」。\n- 多套造型与同名场景无法唯一确认时保留待选。音色标签贴在说话人名字后，已识别讲话身份与已采用音频分别显示。",
+  "sha256": "935b2fc3d835f2a39b2fd2eb9a7d6b774d7959676624a0a1dd28580569697539",
+  "size": 95271093,
+  "publishedAt": "2026-12-06T07:54:34.290684+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "H2agtN3jzjbbfseBlk7DUDhkblAZTSDUbltjIn1+dgX45/OSxnGg6qh+7VxCmpmX7V8thGao5v7q50DP259gAw=="
+    "value": "2nCCM1l2t2fRK5VefFfztcJubKBrKhtOEiuXV+L/W2TLxswW/AvefZi1LZX/6sOdN/v3k0iWlygO1pfDX5ivBA=="
   }
 }
