@@ -1,12 +1,12 @@
 {
-  "version": "2.8.232",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.232/Xingzhou-Film-Tencent-Setup-2.8.232.exe",
-  "notes": "# 行舟影视 2.8.232\n\n- 已绑定的 UStori 画布支持在分镜里一键提交视频。保留当前模型、画幅、时长、分辨率和参考素材，生成完成后自动把视频取回原分镜。\n- 回执暂未返回时继续查询原任务，避免重复付费。浏览器已加载旧版连接扩展时，更新后在扩展管理页重新加载原扩展一次，保留现有配对和画布绑定。",
-  "sha256": "205c26f5487d877e438a5586ed7d897cd8b0a4692f2531608f9590e7ba934364",
-  "size": 95308276,
-  "publishedAt": "2026-12-04T18:23:42.589235+00:00",
+  "version": "2.8.233",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.233/Xingzhou-Film-Tencent-Setup-2.8.233.exe",
+  "notes": "# 行舟影视 2.8.233\n\n- 角色卡采用的音色以「角色名音色」显示和上云。同源记录在分镜素材选择器合并为一行，支持旧云端引用和协作者试听。独立上传的音频保留原文件名。\n- 分镜的【基础设定】将人物、场景和道具参考标记放在名称后并去重。保留原文标点、素材顺序和旧音频编号。旧分镜随正常保存或生成写回。",
+  "sha256": "21fcba91d807ae134be06c05a1939276c25cad4fb04529440c98914f35bd0eeb",
+  "size": 95313569,
+  "publishedAt": "2026-12-06T04:27:38.109235+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "N2+D30FaWl0YXk6lCfT2yU+ppYWzyiDQGrUVsbfsOvvHQy4csec5bGy3DmHSpRU16aghgjjCCMG2CtHzBtdfCw=="
+    "value": "EUPcnXBneI7FxC7xuLP//uwKp/PRoFcSsL3S1nzlnX3XW+6y0SnigcXVb66S4qyu5tPXpeaDQ+JKdyGj8u3pAA=="
   }
 }
