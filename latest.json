@@ -1,12 +1,12 @@
 {
-  "version": "2.8.236",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.236/Xingzhou-Film-Tencent-Setup-2.8.236.exe",
-  "notes": "# 行舟影视 2.8.236\n\n- 人物、场景、道具与音色按基础设定中各区间的主体关联。保留原文标点，参考标签跟随主体，缺少单项时仍可查看已关联素材。\n- 分镜新增「按基础设定补齐关联」。主动导入场景素材也可给唯一匹配的主体补标，两项操作均保留手动移除记录。需要找回移除的素材时可使用「恢复素材」。\n- 多套造型与同名场景无法唯一确认时保留待选。音色标签贴在说话人名字后，已识别讲话身份与已采用音频分别显示。",
-  "sha256": "935b2fc3d835f2a39b2fd2eb9a7d6b774d7959676624a0a1dd28580569697539",
-  "size": 95271093,
-  "publishedAt": "2026-12-06T07:54:34.290684+00:00",
+  "version": "2.8.237",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.237/Xingzhou-Film-Tencent-Setup-2.8.237.exe",
+  "notes": "# 行舟影视 2.8.237\n\n- 导演工作台的单场和整本入口新增 45 秒档，默认仍为 30 秒。整场未取整估时大于 45 且不超过 50 秒时规划为一条，成稿精准估时超过 50 秒时保留实长并提示重分。\n- 分镜单条、批量与提交前按模型当前分辨率对应的时长范围或档位校验。动态发现可将 `happywan` 建议为视频类型，具体执行时长按渠道声明。\n- 协作服务保护已有的 45 秒估时。混合版本协作时，旧版客户端自身导出的 TXT 会将 45 秒档估时降级，建议协作者同步升级。",
+  "sha256": "8633fff20d40dec26111ed782499d1c6760fb951d01c38e2f38451035a645b78",
+  "size": 95279399,
+  "publishedAt": "2026-12-07T18:27:23.555398+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "2nCCM1l2t2fRK5VefFfztcJubKBrKhtOEiuXV+L/W2TLxswW/AvefZi1LZX/6sOdN/v3k0iWlygO1pfDX5ivBA=="
+    "value": "Z4hdiMrie2GdNT3cTyQ7kqvmpT3ibD+K3DAyNhmFzZHW6a2PHh5BfPJNgsFXr04x0JeeIKwwf4I6d+T2Kv2oBw=="
   }
 }
