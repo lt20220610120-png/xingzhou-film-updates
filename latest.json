@@ -1,12 +1,12 @@
 {
-  "version": "2.8.238",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.238/Xingzhou-Film-Tencent-Setup-2.8.238.exe",
-  "notes": "# 行舟影视 2.8.238\n\n- 导演工作台统一单场预览、整本基准和自动分段的计数。15、30、45 秒档分别以未取整的 18、35、50 秒为单条压缩上限，稿件参考栏保留自然估时和目标时长。\n- 已保存的分段与断点沿用原计划。首稿超出容量可重分，缺少自然断点时保留原稿和告警。",
-  "sha256": "43c5ff58586369851f2a3652ac0f7b893ebb7a26dd221b5a3e6a152658c6e4c6",
-  "size": 95279479,
-  "publishedAt": "2026-12-08T02:52:51.177818+00:00",
+  "version": "2.8.239",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.239/Xingzhou-Film-Tencent-Setup-2.8.239.exe",
+  "notes": "# 行舟影视 2.8.239\n\n- 分镜的 LibTV 扣费账号按登录账号、项目和分镜版本在本机记忆。三种范围应用和按建议时长设置同步账号，分镜共享数据只包含制作参数。\n- 资产与美术共用顶部生图渠道。未手动指定时跟随 API 默认，顶部切换时各卡同步。单卡手动选择保留到下一次顶部切换。",
+  "sha256": "d07456327110fc3039afbdc298121a921e4570396f0608bb4d6460de5160a1d3",
+  "size": 95283280,
+  "publishedAt": "2026-12-09T08:31:56.018891+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "BXClFt3Lsn9JM/gknoCGfFexatQ/OE9EVzML2T3yIsQc544DKNsDNiBogiDc65CXsOaUAELnDleVlLord9edBg=="
+    "value": "e2N6Cgfz53mOprcTgPo/iXM+WWLOioTXooO4/f/Ie/TKLHeZEUH8qxTJExNEPLnrg80geQfzNeshI8Xt4YQcBQ=="
   }
 }
