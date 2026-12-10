@@ -1,12 +1,12 @@
 {
-  "version": "2.8.242",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.242/Xingzhou-Film-Tencent-Setup-2.8.242.exe",
-  "notes": "# 行舟影视 2.8.242\n\n- 项目协作音色共享角色候选和采用状态。分镜保留固定音色位置与编号，重新采用后跟随新样音。空槽会在新版提交前拦截。\n- 删除前预告影响。删除已采用样音时按云端入池顺序改采，删空后保留分镜原位。历史样音依照可核实的项目归属迁移。\n- 团队中负责编辑、试听、导出与生成的工作站请一并升级。v2.8.240 / v2.8.241 仍使用旧的本地提交逻辑，部分入口缺少新版空槽检查。",
-  "sha256": "7f2d190d769144ab93a27d50fef43f58905b7156e2b78b6f4c795aef6cb92422",
-  "size": 137406445,
-  "publishedAt": "2026-12-10T08:39:22.454164+00:00",
+  "version": "2.8.243",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.243/Xingzhou-Film-Tencent-Setup-2.8.243.exe",
+  "notes": "# 行舟影视 2.8.243\n\n- UStori 画布支持 Seedance 2.5、Seedance 2.5 Flash、HappyWan 和 HappyWan Prime，连接后自动同步当前画布可用型号。\n- 按纯文生或参考模式校验分辨率、画幅、显式时长与素材数量。支持 HappyWan 系列声明的 2～45 秒。\n- 更新后刷新 UStori 画布，并在浏览器扩展管理页点击「重新加载」。沿用原配对。出现额外积分确认时，请前往原画布核对。",
+  "sha256": "d0503ee58611d39e8a738cee087f30ecf17da49f41f8b1649ba6a4ff070a87ac",
+  "size": 137465623,
+  "publishedAt": "2026-12-10T19:26:47.141124+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "g+aYXXX0wT6fzw3HdsBAzaCEydvc3ylu+S8w1pl2anjhT1TSR8RLDz9kxh1SLhOPrUUYsoqUBqKGD0oEpUYZDA=="
+    "value": "UVlnuytjrELkztKuEF9IF6LYAKB4wUGX5TPt9fRb5/5w73x0JQHhpSINeXvNtVTHTDzZG3vhg4yqGcDu99DkDg=="
   }
 }
