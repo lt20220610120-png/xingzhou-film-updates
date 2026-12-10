@@ -1,12 +1,12 @@
 {
-  "version": "2.8.240",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.240/Xingzhou-Film-Tencent-Setup-2.8.240.exe",
-  "notes": "# 行舟影视 2.8.240\n\n- 分镜切页或重启后恢复到上次工作的分集和场景。主动返回分集列表后会记住列表状态。\n- 本机界面偏好遇到存储配额不足时，优先清理可重建的项目与素材展示快照并重试写入。",
-  "sha256": "ed7e2147fad27b0c428ed2d63842f22df0eeb8fa163cd4d10fc1a2273d7ae617",
-  "size": 95285530,
-  "publishedAt": "2026-12-09T16:51:04.053615+00:00",
+  "version": "2.8.241",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.241/Xingzhou-Film-Tencent-Setup-2.8.241.exe",
+  "notes": "# 行舟影视 2.8.241\n\n- LibTV 参考上传按体积调整超时和重试。保留已确认的上传回执，进度区显示已就绪、待传体积和共享等待。\n- 大尺寸不透明静态参考图优先保留像素尺寸，可在 LibTV 连接设置选择始终上传原图。\n- COS 大文件按签名有效期进行同址重试，遇到结果未确认时保留本机原文件。",
+  "sha256": "7cf285bb963045cb3e3127635b73131286fc10af99b127708bbde9bb872bddcd",
+  "size": 95300920,
+  "publishedAt": "2026-12-10T07:26:26.816374+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "emRWgTbr+/OhqNgpIkpGERIfW4YZTGjSpdnEpTP57+rxSrBEGpmbkxdRVZjGyLIecV3WW9zdq4nKmYLcK1oNDA=="
+    "value": "UsIvkNvcY9fRDpfA1h6FrZTALeS6bqEpnchRfU6f7Hr1f6ZM39h/iZCembNtp528kGPo5Glx7FZQfHz/CcQnDw=="
   }
 }
