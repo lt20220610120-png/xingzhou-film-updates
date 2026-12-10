@@ -1,12 +1,12 @@
 {
-  "version": "2.8.241",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.241/Xingzhou-Film-Tencent-Setup-2.8.241.exe",
-  "notes": "# 行舟影视 2.8.241\n\n- LibTV 参考上传按体积调整超时和重试。保留已确认的上传回执，进度区显示已就绪、待传体积和共享等待。\n- 大尺寸不透明静态参考图优先保留像素尺寸，可在 LibTV 连接设置选择始终上传原图。\n- COS 大文件按签名有效期进行同址重试，遇到结果未确认时保留本机原文件。",
-  "sha256": "7cf285bb963045cb3e3127635b73131286fc10af99b127708bbde9bb872bddcd",
-  "size": 95300920,
-  "publishedAt": "2026-12-10T07:26:26.816374+00:00",
+  "version": "2.8.242",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.242/Xingzhou-Film-Tencent-Setup-2.8.242.exe",
+  "notes": "# 行舟影视 2.8.242\n\n- 项目协作音色共享角色候选和采用状态。分镜保留固定音色位置与编号，重新采用后跟随新样音。空槽会在新版提交前拦截。\n- 删除前预告影响。删除已采用样音时按云端入池顺序改采，删空后保留分镜原位。历史样音依照可核实的项目归属迁移。\n- 团队中负责编辑、试听、导出与生成的工作站请一并升级。v2.8.240 / v2.8.241 仍使用旧的本地提交逻辑，部分入口缺少新版空槽检查。",
+  "sha256": "7f2d190d769144ab93a27d50fef43f58905b7156e2b78b6f4c795aef6cb92422",
+  "size": 137406445,
+  "publishedAt": "2026-12-10T08:39:22.454164+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "UsIvkNvcY9fRDpfA1h6FrZTALeS6bqEpnchRfU6f7Hr1f6ZM39h/iZCembNtp528kGPo5Glx7FZQfHz/CcQnDw=="
+    "value": "g+aYXXX0wT6fzw3HdsBAzaCEydvc3ylu+S8w1pl2anjhT1TSR8RLDz9kxh1SLhOPrUUYsoqUBqKGD0oEpUYZDA=="
   }
 }
