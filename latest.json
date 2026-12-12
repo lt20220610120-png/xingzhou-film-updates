@@ -1,12 +1,12 @@
 {
-  "version": "2.8.245",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.245/Xingzhou-Film-Tencent-Setup-2.8.245.exe",
-  "notes": "# 行舟影视 2.8.245\n\n- 新项目的导演自动分段采用五档表演节奏，默认「标准」。拖动或滚轮即可预览，明确等待时长保持不变。\n- 按对白回合、动作先后和每条收尾分别核算，优先选择均衡的自然切点，完整表演超过上限会提前提示。整本预览显示待生成总条数。\n- 老项目保留旧节奏、成稿和暂停进度，可在自动分段中选择「新版节奏」对比后切换。切换只影响后续新划分。\n- 本次仅更新桌面端，成稿精准估时和云端服务保持不变。",
-  "sha256": "de0eab460dd1762d3922f4a8fd98663959d5d4712ff2f8bb7259a03e417b17b3",
-  "size": 137421637,
-  "publishedAt": "2026-12-12T02:32:28.129715+00:00",
+  "version": "2.8.246",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.246/Xingzhou-Film-Tencent-Setup-2.8.246.exe",
+  "notes": "# 行舟影视 2.8.246\n\n- 分镜顶部和单卡先选 UStori 画布，模型列表只显示这张画布可用的型号。切换画布时优先保留可用的同款模型和生成参数。\n- 点击生成时优先使用原画布。若浏览器正开着同项目的另一张画布，连接扩展可在后台新标签页打开目标画布，核对通过后提交。刷新网页或短暂掉线时会等待重新连接。\n- 升级后请在 Edge 或 Chrome 的扩展管理页重新加载「行舟影视 · UStori画布连接」至 1.4.0，沿用原配对和已保存画布。",
+  "sha256": "4f9615d52c727482d61f08864115eafa0aad0df0fa48c2af886bba7ab9984dfa",
+  "size": 137425005,
+  "publishedAt": "2026-12-12T15:27:24.296705+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "8kvvaWjYIzfAbHgxDHPbhyVSa0XMJVUL5VRjKUupQohlcv0w2lYFF1ARBt7ZMXpRcJ+RTS5cC3oRPpNVJBp0Cw=="
+    "value": "jno1YlehefcSwHwN26dHrDoVXKhf+B5We+fnaoVHFApkFTOomVWi+GZxMx9uFhn//BlbexiSdsdZxkLMpKYIBg=="
   }
 }
