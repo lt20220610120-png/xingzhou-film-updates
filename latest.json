@@ -1,12 +1,12 @@
 {
-  "version": "2.8.243",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.243/Xingzhou-Film-Tencent-Setup-2.8.243.exe",
-  "notes": "# 行舟影视 2.8.243\n\n- UStori 画布支持 Seedance 2.5、Seedance 2.5 Flash、HappyWan 和 HappyWan Prime，连接后自动同步当前画布可用型号。\n- 按纯文生或参考模式校验分辨率、画幅、显式时长与素材数量。支持 HappyWan 系列声明的 2～45 秒。\n- 更新后刷新 UStori 画布，并在浏览器扩展管理页点击「重新加载」。沿用原配对。出现额外积分确认时，请前往原画布核对。",
-  "sha256": "d0503ee58611d39e8a738cee087f30ecf17da49f41f8b1649ba6a4ff070a87ac",
-  "size": 137465623,
-  "publishedAt": "2026-12-10T19:26:47.141124+00:00",
+  "version": "2.8.244",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.244/Xingzhou-Film-Tencent-Setup-2.8.244.exe",
+  "notes": "# 行舟影视 2.8.244\n\n- 导演自动划分按所选的 15、30、45 秒上限计算条数，刚超过上限的小数也计入下一条。单场和整本预览同步显示过线小数。自然切点不足时保留完整表演并提示。\n- 已保存的紧凑单条及暂停进度可继续使用。主动重新生成或重分时按新上限划分，手动分段保持原样。\n- 新建整本自动生成任务默认处理待生成和未完成场景，跳过已完成稿。重跑半稿会把旧结果保留在历史中。需要沿用半稿时，请选原任务的「继续未完成部分」。\n- 成稿精准估时保留 18、35、50 秒的缓冲上界。节奏刻度、语速和估算公式保持不变。本次仅更新桌面端。",
+  "sha256": "73839f57f19375a34d3ae69d6c34bbd2adb09ae7219a7b5b1a1904ba7f369222",
+  "size": 137411866,
+  "publishedAt": "2026-12-12T02:05:54.482588+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "UVlnuytjrELkztKuEF9IF6LYAKB4wUGX5TPt9fRb5/5w73x0JQHhpSINeXvNtVTHTDzZG3vhg4yqGcDu99DkDg=="
+    "value": "CJmrc/8QCVS+CG+GT5Frf1dSpNsf1etvC5pSPeo9LMM3NFpz0wx0GAgzcOgm4NEGqWh96aulLlh4qVJk7tGEAQ=="
   }
 }
