@@ -1,12 +1,12 @@
 {
-  "version": "2.8.244",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.244/Xingzhou-Film-Tencent-Setup-2.8.244.exe",
-  "notes": "# 行舟影视 2.8.244\n\n- 导演自动划分按所选的 15、30、45 秒上限计算条数，刚超过上限的小数也计入下一条。单场和整本预览同步显示过线小数。自然切点不足时保留完整表演并提示。\n- 已保存的紧凑单条及暂停进度可继续使用。主动重新生成或重分时按新上限划分，手动分段保持原样。\n- 新建整本自动生成任务默认处理待生成和未完成场景，跳过已完成稿。重跑半稿会把旧结果保留在历史中。需要沿用半稿时，请选原任务的「继续未完成部分」。\n- 成稿精准估时保留 18、35、50 秒的缓冲上界。节奏刻度、语速和估算公式保持不变。本次仅更新桌面端。",
-  "sha256": "73839f57f19375a34d3ae69d6c34bbd2adb09ae7219a7b5b1a1904ba7f369222",
-  "size": 137411866,
-  "publishedAt": "2026-12-12T02:05:54.482588+00:00",
+  "version": "2.8.245",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.245/Xingzhou-Film-Tencent-Setup-2.8.245.exe",
+  "notes": "# 行舟影视 2.8.245\n\n- 新项目的导演自动分段采用五档表演节奏，默认「标准」。拖动或滚轮即可预览，明确等待时长保持不变。\n- 按对白回合、动作先后和每条收尾分别核算，优先选择均衡的自然切点，完整表演超过上限会提前提示。整本预览显示待生成总条数。\n- 老项目保留旧节奏、成稿和暂停进度，可在自动分段中选择「新版节奏」对比后切换。切换只影响后续新划分。\n- 本次仅更新桌面端，成稿精准估时和云端服务保持不变。",
+  "sha256": "de0eab460dd1762d3922f4a8fd98663959d5d4712ff2f8bb7259a03e417b17b3",
+  "size": 137421637,
+  "publishedAt": "2026-12-12T02:32:28.129715+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "CJmrc/8QCVS+CG+GT5Frf1dSpNsf1etvC5pSPeo9LMM3NFpz0wx0GAgzcOgm4NEGqWh96aulLlh4qVJk7tGEAQ=="
+    "value": "8kvvaWjYIzfAbHgxDHPbhyVSa0XMJVUL5VRjKUupQohlcv0w2lYFF1ARBt7ZMXpRcJ+RTS5cC3oRPpNVJBp0Cw=="
   }
 }
