@@ -1,12 +1,12 @@
 {
-  "version": "2.8.246",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.246/Xingzhou-Film-Tencent-Setup-2.8.246.exe",
-  "notes": "# 行舟影视 2.8.246\n\n- 分镜顶部和单卡先选 UStori 画布，模型列表只显示这张画布可用的型号。切换画布时优先保留可用的同款模型和生成参数。\n- 点击生成时优先使用原画布。若浏览器正开着同项目的另一张画布，连接扩展可在后台新标签页打开目标画布，核对通过后提交。刷新网页或短暂掉线时会等待重新连接。\n- 升级后请在 Edge 或 Chrome 的扩展管理页重新加载「行舟影视 · UStori画布连接」至 1.4.0，沿用原配对和已保存画布。",
-  "sha256": "4f9615d52c727482d61f08864115eafa0aad0df0fa48c2af886bba7ab9984dfa",
-  "size": 137425005,
-  "publishedAt": "2026-12-12T15:27:24.296705+00:00",
+  "version": "2.8.247",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.247/Xingzhou-Film-Tencent-Setup-2.8.247.exe",
+  "notes": "# 行舟影视 2.8.247\n\n- 分镜「生成结果」右侧改为三个图标，依次为刷新、上传视频和删除全部。悬停可查看名称，删除前仍需确认。",
+  "sha256": "bf29944bfd0394e282cf4e7a3e9b4ac6e4d5983d495f808750c2f6f4890e3bee",
+  "size": 137425638,
+  "publishedAt": "2026-12-13T10:07:39.452562+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "jno1YlehefcSwHwN26dHrDoVXKhf+B5We+fnaoVHFApkFTOomVWi+GZxMx9uFhn//BlbexiSdsdZxkLMpKYIBg=="
+    "value": "mdR7jgfAWKyXsoEdGMKkOz98GCKn4aRqp7Zuubi8uCTQji1Y02oqZnn91bg7RAIfcIGBXGN2tRGV0C+EcxH/Cg=="
   }
 }
