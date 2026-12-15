@@ -1,12 +1,12 @@
 {
-  "version": "2.8.247",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.247/Xingzhou-Film-Tencent-Setup-2.8.247.exe",
-  "notes": "# 行舟影视 2.8.247\n\n- 分镜「生成结果」右侧改为三个图标，依次为刷新、上传视频和删除全部。悬停可查看名称，删除前仍需确认。",
-  "sha256": "bf29944bfd0394e282cf4e7a3e9b4ac6e4d5983d495f808750c2f6f4890e3bee",
-  "size": 137425638,
-  "publishedAt": "2026-12-13T10:07:39.452562+00:00",
+  "version": "2.8.248",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.248/Xingzhou-Film-Tencent-Setup-2.8.248.exe",
+  "notes": "# 行舟影视 2.8.248\n\n- 分镜更准确地关联并列人物、场景及造型，识别日期、天气与内外景。清单漏挂时可补入项目内唯一匹配的已采用图片。遇到冲突保留待选。\n- 分镜新增「精简参考」。可勾选暂排背景人物图片，随时一键恢复。保留原文、音色和手动删除记录。\n- 修复图片与音频同编号时的引用错位。提交前检查空号、越界编号及重复素材节点。\n- 仅更新桌面端，沿用现有 LibTV 传输格式、素材命名和原图选项。",
+  "sha256": "6406d97e7301c10cd15108badc82751f3fe2cdd59156b84e37f204f120652687",
+  "size": 137434074,
+  "publishedAt": "2026-12-15T02:43:20.784177+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "mdR7jgfAWKyXsoEdGMKkOz98GCKn4aRqp7Zuubi8uCTQji1Y02oqZnn91bg7RAIfcIGBXGN2tRGV0C+EcxH/Cg=="
+    "value": "M7nSelqJp5GOy4lQv7QqWO//fuopECCqU5Vn2H/U3GXMbgwe2a1MlVx58Bymg8+dqEF8NSDUIgenjIPvdmzRCQ=="
   }
 }
