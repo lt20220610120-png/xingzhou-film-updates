@@ -1,12 +1,12 @@
 {
-  "version": "2.8.249",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.249/Xingzhou-Film-Tencent-Setup-2.8.249.exe",
-  "notes": "分镜提交到 LibTV 时，Seedance 2.5、HappyWan 和 HappyWan-Prime 全能参考支持官网原生图音视频标签，Lib Image 参考图生图支持原生图片标签。编辑和导出仍保留原编号。\n\n新上传的素材名称优先展示序号和业务名。创建草稿后核对素材身份、连线与生成设置，发现不一致时保留草稿、停止自动启动。仅上传画布也会核对。\n\n本次仅更新桌面端，参考图压缩策略和原图开关不变。",
-  "sha256": "5c6b98dd5db58a6f1052a15f44cf57eec7a009dbe62581cdfa76a15c5972019f",
-  "size": 137437322,
-  "publishedAt": "2026-12-15T03:47:07.296933+00:00",
+  "version": "2.8.250",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.250/Xingzhou-Film-Tencent-Setup-2.8.250.exe",
+  "notes": "修复剪辑页下载共享成片时可能报错的问题。\n\n修复 LibTV 单条任务重启检查报错，以及多批次同时恢复时可能误用其他批次状态的问题。\n\n减少分镜发布时重复查找素材的开销，减少资产图片加载时的重复刷新。",
+  "sha256": "6ea9149d0c33bfa740e08c6de4e907fff020a8c78e5003b94764854281e38ce0",
+  "size": 137436362,
+  "publishedAt": "2026-12-15T05:51:38.141188+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "6bISvZvhsUsTesMj3QC1smmP+LWWAH0bWSotj/kIF9NRvzCk60l+dCiq4DprI3nwWQHVyudMGquR8Snm3/NsBg=="
+    "value": "AFMou8cvZKUaF5L4dgbLd2KPMKwmCAWeUA52H+5ESAtht8YEEuxz12ujJzX0ICNTdoIQ1HvK4vbaUHVD6m7cBA=="
   }
 }
