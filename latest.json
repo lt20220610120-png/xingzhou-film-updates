@@ -1,12 +1,12 @@
 {
-  "version": "2.8.250",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.250/Xingzhou-Film-Tencent-Setup-2.8.250.exe",
-  "notes": "修复剪辑页下载共享成片时可能报错的问题。\n\n修复 LibTV 单条任务重启检查报错，以及多批次同时恢复时可能误用其他批次状态的问题。\n\n减少分镜发布时重复查找素材的开销，减少资产图片加载时的重复刷新。",
-  "sha256": "6ea9149d0c33bfa740e08c6de4e907fff020a8c78e5003b94764854281e38ce0",
-  "size": 137436362,
-  "publishedAt": "2026-12-15T05:51:38.141188+00:00",
+  "version": "2.8.251",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.251/Xingzhou-Film-Tencent-Setup-2.8.251.exe",
+  "notes": "修复 LibTV 部分模型（包括 Seedance 2.5）返回提示词长度上限为 0 时，连一个字也会被误判为超限、无法提交的问题。\n\n模型明确提供正数上限时，提交前和引用转换后继续核对长度。超限提示会显示当前长度、上限和超出数量。原有提示词、参考素材和造型选择均保留。",
+  "sha256": "578f9507322e5f6d7fa3235280817a1883d9a28c28f9f8719188763520440722",
+  "size": 137436741,
+  "publishedAt": "2026-12-15T06:50:48.847820+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "AFMou8cvZKUaF5L4dgbLd2KPMKwmCAWeUA52H+5ESAtht8YEEuxz12ujJzX0ICNTdoIQ1HvK4vbaUHVD6m7cBA=="
+    "value": "UIW3N9qbyl5mMZSbKndo1QFIeuhmxoSng+nbEssUNxeH8j6LtQKrPdCvDQQhg6ej94iG90quB/MdOS0sxvZKAw=="
   }
 }
