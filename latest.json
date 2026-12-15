@@ -1,12 +1,12 @@
 {
-  "version": "2.8.248",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.248/Xingzhou-Film-Tencent-Setup-2.8.248.exe",
-  "notes": "# 行舟影视 2.8.248\n\n- 分镜更准确地关联并列人物、场景及造型，识别日期、天气与内外景。清单漏挂时可补入项目内唯一匹配的已采用图片。遇到冲突保留待选。\n- 分镜新增「精简参考」。可勾选暂排背景人物图片，随时一键恢复。保留原文、音色和手动删除记录。\n- 修复图片与音频同编号时的引用错位。提交前检查空号、越界编号及重复素材节点。\n- 仅更新桌面端，沿用现有 LibTV 传输格式、素材命名和原图选项。",
-  "sha256": "6406d97e7301c10cd15108badc82751f3fe2cdd59156b84e37f204f120652687",
-  "size": 137434074,
-  "publishedAt": "2026-12-15T02:43:20.784177+00:00",
+  "version": "2.8.249",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.249/Xingzhou-Film-Tencent-Setup-2.8.249.exe",
+  "notes": "分镜提交到 LibTV 时，Seedance 2.5、HappyWan 和 HappyWan-Prime 全能参考支持官网原生图音视频标签，Lib Image 参考图生图支持原生图片标签。编辑和导出仍保留原编号。\n\n新上传的素材名称优先展示序号和业务名。创建草稿后核对素材身份、连线与生成设置，发现不一致时保留草稿、停止自动启动。仅上传画布也会核对。\n\n本次仅更新桌面端，参考图压缩策略和原图开关不变。",
+  "sha256": "5c6b98dd5db58a6f1052a15f44cf57eec7a009dbe62581cdfa76a15c5972019f",
+  "size": 137437322,
+  "publishedAt": "2026-12-15T03:47:07.296933+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "M7nSelqJp5GOy4lQv7QqWO//fuopECCqU5Vn2H/U3GXMbgwe2a1MlVx58Bymg8+dqEF8NSDUIgenjIPvdmzRCQ=="
+    "value": "6bISvZvhsUsTesMj3QC1smmP+LWWAH0bWSotj/kIF9NRvzCk60l+dCiq4DprI3nwWQHVyudMGquR8Snm3/NsBg=="
   }
 }
