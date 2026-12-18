@@ -1,12 +1,12 @@
 {
-  "version": "2.8.251",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.251/Xingzhou-Film-Tencent-Setup-2.8.251.exe",
-  "notes": "修复 LibTV 部分模型（包括 Seedance 2.5）返回提示词长度上限为 0 时，连一个字也会被误判为超限、无法提交的问题。\n\n模型明确提供正数上限时，提交前和引用转换后继续核对长度。超限提示会显示当前长度、上限和超出数量。原有提示词、参考素材和造型选择均保留。",
-  "sha256": "578f9507322e5f6d7fa3235280817a1883d9a28c28f9f8719188763520440722",
-  "size": 137436741,
-  "publishedAt": "2026-12-15T06:50:48.847820+00:00",
+  "version": "2.8.252",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.252/Xingzhou-Film-Tencent-Setup-2.8.252.exe",
+  "notes": "修复行首 △、▲ 影响动作行人物识别的问题，保留原剧本和台词中的符号。\n\n无需核实发布模式下，没有分镜提示词的场景也能发布已就绪的美术清单，避免资产页空白或误报发布完成。\n\n同一角色跨年龄参考时，角色卡和单张、批量生图提示词明确本次目标年龄或年龄阶段。参考其他年龄的造型时，保留人物辨识特征，按目标年龄调整面容和身材比例。",
+  "sha256": "a0b8889bef64f8e80e0b877c2c1ed84eb3104d86e59a015a8920d69422f4e7a5",
+  "size": 137441873,
+  "publishedAt": "2026-12-18T10:35:07.496575+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "UIW3N9qbyl5mMZSbKndo1QFIeuhmxoSng+nbEssUNxeH8j6LtQKrPdCvDQQhg6ej94iG90quB/MdOS0sxvZKAw=="
+    "value": "BIeD9518lL0mj01GkkxtP8wn0T184oeMBQcLpIC4OYP/eqPs6RcUqx/vojQKukJlYwJIfNgFoNal3feUW//7BA=="
   }
 }
