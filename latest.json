@@ -1,12 +1,12 @@
 {
-  "version": "2.8.258",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.258/Xingzhou-Film-Tencent-Setup-2.8.258.exe",
-  "notes": "小说改编、故事梗概与美术清单内置规则按授权加载，减小安装包内规则暴露。长篇分集窗口配额由云端按长度统一计算，保留原模型与本机工作流。",
-  "sha256": "945ef12dc2d24c2fba1ab47f3adf490135566bf1a658f4c46c53d00d9d52d0b6",
-  "size": 137185516,
-  "publishedAt": "2026-12-29T18:57:33.530676+00:00",
+  "version": "2.8.259",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.259/Xingzhou-Film-Tencent-Setup-2.8.259.exe",
+  "notes": "提升内置创作规则保护，缩短缓存留存，拦截长段规则回显。精准估时和分镜划分采用本机编译计算，保留现有模型和工作流程。",
+  "sha256": "4f37ed9845cb290c161e48d62ab6e7c83f05471c856f3846c0d39dd67326db76",
+  "size": 137181864,
+  "publishedAt": "2026-12-29T19:21:02.088432+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "NdWOCtfmCtkF6KyA/F9NJlPsjJnRUIFLxEzbF5aTLDQERQ7Tp/2zrV10Hl1YALTk7EnwOz6P5ZWPrsd31bZeBA=="
+    "value": "eqkDsZJWFJUrK1Rz4unhE+u9tfW6gRF73qRz/yNtL669DbHrRLCb6MrgfyPHExqC1LxuAz/Byf6zb32SuMCPAg=="
   }
 }
