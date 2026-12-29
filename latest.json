@@ -1,12 +1,12 @@
 {
-  "version": "2.8.257",
-  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.257/Xingzhou-Film-Tencent-Setup-2.8.257.exe",
-  "notes": "减少桌面安装包中的开发信息，强化发布文件检查。自带云端 Skill 增加私有规则输出拦截和账户任务隔离保护。",
-  "sha256": "e2ffded5073dc9ee56001847723f9e96baff7976a18ac4a08f91b6a396a6f243",
-  "size": 137266233,
-  "publishedAt": "2026-12-29T18:33:04.340397+00:00",
+  "version": "2.8.258",
+  "installerUrl": "https://github.com/lt20220610120-png/xingzhou-film-updates/releases/download/v2.8.258/Xingzhou-Film-Tencent-Setup-2.8.258.exe",
+  "notes": "小说改编、故事梗概与美术清单内置规则按授权加载，减小安装包内规则暴露。长篇分集窗口配额由云端按长度统一计算，保留原模型与本机工作流。",
+  "sha256": "945ef12dc2d24c2fba1ab47f3adf490135566bf1a658f4c46c53d00d9d52d0b6",
+  "size": 137185516,
+  "publishedAt": "2026-12-29T18:57:33.530676+00:00",
   "signature": {
     "algorithm": "Ed25519",
-    "value": "IGG8WNlxjVQ4bKyUl6eCD9ocwe+oeuGAzn6UGuiIaFSk6pFA8reP5+4mRjWHUPJVE1hyx92cBFXjOaR2l6R+BQ=="
+    "value": "NdWOCtfmCtkF6KyA/F9NJlPsjJnRUIFLxEzbF5aTLDQERQ7Tp/2zrV10Hl1YALTk7EnwOz6P5ZWPrsd31bZeBA=="
   }
 }
